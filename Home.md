@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Home
 
 ## Config / Run
@@ -47,3 +48,6 @@
 * notifications
 
 *
+=======
+Welcome to the hackstagram wiki!
+>>>>>>> 4d5649bc829d6fcc5aa4d9fb8a0fb235e6e7e93d
