@@ -1,10 +1,11 @@
-<<<<<<< HEAD
+
 # Home
 
 ## Config / Run
 
 [adapted from this guide](https://github.com/meteor/meteor/wiki/Meteor-Cordova-Phonegap-integration)
 [and this one!]((https://github.com/meteor/meteor/wiki/How-to-submit-your-Android-app-to-Play-Store))
+[this is the example projects repo](https://github.com/meteor/mobile-packages/tree/master/examples/solomo)
 
 1. Clone repo
 2. deploy with `meteor deploy hackstagram.meteor.com`
