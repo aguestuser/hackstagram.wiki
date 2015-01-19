@@ -6,6 +6,7 @@
 * [guide to meteor with cordova](https://github.com/meteor/meteor/wiki/Meteor-Cordova-Phonegap-integration)
 * [guide to publishing to google play store]((https://github.com/meteor/meteor/wiki/How-to-submit-your-Android-app-to-Play-Store))
 * [meteor example projects repo](https://github.com/meteor/mobile-packages/tree/master/examples/solomo)
+* [cordova apis](http://docs.phonegap.com/en/edge/cordova_plugins_pluginapis.md.html#Plugin%20APIs)
 
 1. Clone repo
 2. deploy with `meteor deploy hackstagram.meteor.com`
