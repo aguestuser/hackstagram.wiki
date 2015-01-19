@@ -1,6 +1,11 @@
 
 # Home
 
+## Install Meteor
+* [see this guide](https://github.com/meteor/meteor/wiki/Meteor-Cordova-Phonegap-integration)
+`$ curl https://install.meteor.com | /bin/sh`
+
+
 ## Config / Run
 
 * [guide to meteor with cordova](https://github.com/meteor/meteor/wiki/Meteor-Cordova-Phonegap-integration)
@@ -8,7 +13,11 @@
 * [meteor example projects repo](https://github.com/meteor/mobile-packages/tree/master/examples/solomo)
 * [cordova apis](http://docs.phonegap.com/en/edge/cordova_plugins_pluginapis.md.html#Plugin%20APIs)
 
-1. Clone repo
+
+
+* clone this repo 
+* run locally with `meteor`
+
 2. deploy with `meteor deploy hackstagram.meteor.com`
 3. build with `meteor build ../hackstagram_compiled --server=hackstagram.meteor.com`
 4. extract apk with `cd <where_you_have_it>` then `tar -zxvf hackstagram.tar.gz`
