@@ -58,7 +58,7 @@
 
 * photos
   * ~~captioning~~
-  * logins/account
+  * ~~logins/account~~
   * vote up/down
   * view nearby
   * deploy
