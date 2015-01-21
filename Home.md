@@ -1,6 +1,11 @@
-
 # Home
 
+Table of contents
+* [Install](#install)
+
+
+
+<a name='install'>
 ## Install Meteor
 * [see this guide](https://github.com/meteor/meteor/wiki/Meteor-Cordova-Phonegap-integration)
 `$ curl https://install.meteor.com | /bin/sh`
