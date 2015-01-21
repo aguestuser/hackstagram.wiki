@@ -33,9 +33,9 @@
 ## To Do
 
 * ~~take a picture "in the wild!"~~
-* ~~learn about re-deploying by:
-  * change text, redeploy -- does it push?
-  *~~
+* ~~learn about re-deploying by:~~
+  ~~* change text, redeploy -- does it push?~~
+  ~~*~~
 * ~~brainstorm cool features~~
 * learn how to deploy to Play store & update
 * read docs
@@ -57,3 +57,18 @@
 * collapse multiple photos into cluster
 
 * notifications
+
+## Inspecting mongo database
+
+* Projection query: 
+```
+db.photos.find({}, {marker: true})
+```
+* Updating the $set field:
+```
+Photos.update({_id: photoId},
+              {
+               $set: {'marker.infoWindowContent': "<div>" + caption + "</div>" + "<a href='/pictures/" + photoId + "'> <img width='100' src='" + imageData + "' /></a>"}
+              }
+);
+```
