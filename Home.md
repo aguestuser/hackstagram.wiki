@@ -42,12 +42,14 @@
 
 ## Wish List
 
-* photo vertical
+* photos
   * ~~captioning~~
   * logins/account
   * vote up/down
   * view nearby
   * deploy
+  * delete picture
+
 
 * intersection sharing
 
