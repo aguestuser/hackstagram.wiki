@@ -1,7 +1,12 @@
 # Home
 
-Table of contents
+**Table of contents**
 * [Install](#install)
+* [Config / Run/](#config)
+* [Changing some stuff](#changing)
+* [To Do](#todo)
+* [Wish List](#wishlist)
+* [Inspecting mongo database](#mongo)
 
 
 
@@ -11,6 +16,7 @@ Table of contents
 `$ curl https://install.meteor.com | /bin/sh`
 
 
+<a name='config'>
 ## Config / Run
 
 * [guide to meteor with cordova](https://github.com/meteor/meteor/wiki/Meteor-Cordova-Phonegap-integration)
@@ -32,9 +38,11 @@ Table of contents
 4. load it to your phone [using these instructions](http://www.ubergizmo.com/how-to/how-to-install-apk-files-sideloading-on-android/)
 * might require installing [Android File Transfer for Mac](https://www.android.com/filetransfer/#tips)
 
+<a name='changing'>
 ## Changing some stuff
 * here's a [useful to commit](https://github.com/aguestuser/hackstagram/commit/4811451950ed1846d15e5383c1e962794bc823f5) to consult about how to change stome stuff across the stack of the app
 
+<a name='todo'>
 ## To Do
 
 * ~~take a picture "in the wild!"~~
@@ -45,6 +53,7 @@ Table of contents
 * learn how to deploy to Play store & update
 * read docs
 
+<a name='wishlist'>
 ## Wish List
 
 * photos
@@ -65,6 +74,7 @@ Table of contents
 
 * notifications
 
+<a name='mongo'>
 ## Inspecting mongo database
 
 * Projection query: 
