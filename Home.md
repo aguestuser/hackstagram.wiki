@@ -32,18 +32,18 @@
 
 ## To Do
 
-* take a picture "in the wild!"
-* learn about re-deploying by:
+* ~~take a picture "in the wild!"~~
+* ~~learn about re-deploying by:
   * change text, redeploy -- does it push?
-  *
-* brainstorm cool features
-* learn how to deploy to store & update
+  *~~
+* ~~brainstorm cool features~~
+* learn how to deploy to Play store & update
 * read docs
 
 ## Wish List
 
 * photo vertical
-  * captioning
+  * ~~captioning~~
   * logins/account
   * vote up/down
   * view nearby
@@ -57,8 +57,3 @@
 * collapse multiple photos into cluster
 
 * notifications
-
-*
-=======
-Welcome to the hackstagram wiki!
->>>>>>> 4d5649bc829d6fcc5aa4d9fb8a0fb235e6e7e93d
