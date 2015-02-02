@@ -59,10 +59,12 @@
 * photos
   * ~~captioning~~
   * ~~logins/account~~
+  * ~~edit caption~~
   * vote up/down
   * view nearby
   * deploy
   * delete picture
+  * styling with bootstrap(?)
 
 
 * intersection sharing
